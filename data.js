@@ -506,6 +506,37 @@ window.JOBS_DASHBOARD_DATA = {
       notes: ""
     },
     {
+      id: "madar-cx-manager",
+      title: "Customer Experience Manager",
+      company: "مدار (Madar — مملوكة لشركة علم Elm)",
+      sector: "لوجستيات رقمية تابعة لعلم · الرياض",
+      track: "cx",
+      platform: "Indeed SmartApply (معبّأ بانتظار reCAPTCHA)",
+      appliedDate: "2026-12-29",
+      status: "ready",
+      expectedSalary: "18,000 ريال",
+      url: "https://sa.indeed.com/viewjob?jk=7b89b032645f7531",
+      actionNote: "تمت تعبئة النموذج بالكامل حتى صفحة المراجعة الأخيرة في تبويب Indeed — فقط اضغطي «I'm not a robot» ثم Submit your application.",
+      aboutCompany:
+        "منصة مدار الرقمية للخدمات اللوجستية مملوكة لشركة علم (Elm) الرائدة في التحول الرقمي بالسعودية، وتدير رحلات الشحن الرقمي وتجربة العملاء والشركات في قطاع النقل واللوجستيات.",
+      expectedQuestions: [
+        {
+          q: "وش تعرفين عن مدار وعلاقتها بشركة علم؟",
+          a: "مدار منصة لوجستية رقمية تابعة لشركة علم تجمع الشاحنين والناقلين رقمياً، ما يجعل تجربة العميل (CX) وسلاسة استخدام المنصة وتقليل الاحتكاك في الطلبات والتتبع عنصراً حاسماً في النمو."
+        },
+        {
+          q: "كيف تربطين بين تجربة المستخدم (UX) وتجربة العميل (CX) في منصة رقمية؟",
+          a: "اربطي خبرتك المزدوجة في Smart NASA (CX Manager) وأمانة الرياض (UX Audits وPersonas وJourneys) لتحويل شكاوى العملاء اليومية إلى تحسينات مباشرة في الشاشات والتدفقات."
+        }
+      ],
+      questionsToAsk: [
+        "ما أبرز نقطة ألم يواجهها عملاء مدار حالياً في الرحلة الرقمية أو الدعم؟",
+        "كيف يتعاون فريق CX مع فريق المنتج والتصميم داخل مدار وعلم؟"
+      ],
+      boostSkills: ["B2B Logistics CX", "Journey Mapping", "CSAT / NPS & CRM Analytics", "شهادة CCXP"],
+      notes: ""
+    },
+    {
       id: "smartchoice-spd",
       title: "Senior Product Designer",
       company: "SmartChoice International GCC",
@@ -739,10 +770,11 @@ window.JOBS_DASHBOARD_DATA = {
     { name: "مصرف الإنماء", category: "بنك إسلامي · الأولوية #1", url: "https://career.alinma.com", note: "خدمة العميلات، CX، وتصميم UX" },
     { name: "بنك البلاد", category: "بنك إسلامي · الأولوية #2", url: "https://irecruitment.bankalbilad.com.sa", note: "خدمة العملاء، تجربة العميل، والتصميم" },
     { name: "D360 Bank", category: "بنك رقمي إسلامي", url: "https://www.careers.sa/en/companies/d360-bank", note: "Product Design & Digital CX" },
-    { name: "stc bank", category: "بنك رقمي", url: "https://www.linkedin.com/company/stcbank/jobs/", note: "شواغر تجربة المستخدم والمنتج" },
-    { name: "برق (Barq)", category: "فينتك / محفظة رقمية", url: "https://www.linkedin.com/company/usebarq/jobs/", note: "تصميم المنتجات وتجربة العميل" },
-    { name: "علم (Elm)", category: "شبه حكومي تقني", url: "https://www.careers.sa/en/companies/elm", note: "UX / UI وتحول رقمي حكومي" },
-    { name: "سدايا (SDAIA)", category: "هيئة حكومية", url: "https://sdaia.gov.sa", note: "منصات وطنية وذكاء اصطناعي" },
-    { name: "ثقة ولين وتحكم", category: "جهات تحول رقمي", url: "https://www.careers.sa", note: "رواتب عالية ومشاريع غير ترفيهية" }
+    { name: "stc bank · برق", category: "بنوك ومحافظ رقمية", url: "https://www.linkedin.com/company/stcbank/jobs/", note: "شواغر تجربة المستخدم والمنتج" },
+    { name: "هيئة الزكاة والضريبة (ZATCA)", category: "جهة حكومية · أولوية عالية", url: "https://careers.zatca.gov.sa", note: "تجربة المستفيد والرحلات الرقمية والأبحاث" },
+    { name: "التأمينات الاجتماعية (GOSI)", category: "جهة حكومية · عبر جدارات", url: "https://jadarat.sa", note: "تُعلن وظائفها الرسمية عبر منصة جدارات" },
+    { name: "ديوان المظالم · النيابة العامة", category: "جهات عدلية وحكومية", url: "https://jadarat.sa", note: "متابعة المسابقات الوظيفية ومنصة جدارات" },
+    { name: "د. سليمان الحبيب · دله · التخصصي", category: "مستشفيات الرياض الكبرى", url: "https://talents.hmg.com/jobs", note: "تجربة المريض Patient Experience وUX الصحي" },
+    { name: "علم (Elm) · سدايا · ثقة · لين", category: "جهات تحول رقمي كبرى", url: "https://www.careers.sa/en/companies/elm", note: "رواتب عالية ومشاريع وطنية غير ترفيهية" }
   ]
 };
