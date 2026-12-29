@@ -341,12 +341,12 @@ window.JOBS_DASHBOARD_DATA = {
       company: "SiFi (ساي فاي)",
       sector: "فينتك سعودية لإدارة مصروفات الشركات · الرياض",
       track: "banking",
-      platform: "LinkedIn Easy Apply (متبقي سؤال واحد)",
-      appliedDate: "2026-12-29",
-      status: "ready",
+      platform: "LinkedIn Easy Apply",
+      appliedDate: "2026-12-30",
+      status: "submitted",
       expectedSalary: "10,000 – 15,000 ريال",
       url: "https://www.linkedin.com/jobs/view/4502625429/",
-      actionNote: "جاهز للإرسال فور تزويدي بالحالة الاجتماعية (سبب ترك العمل تم اعتماده: انتهاء المشروع).",
+      actionNote: "تم إرسال التقديم بنجاح عبر LinkedIn Easy Apply (خبرة 1–2 سنة، سبب الترك: انتهاء المشروع، المباشرة فوراً).",
       aboutCompany:
         "SiFi شركة تقنية مالية (Fintech) سعودية مرخصة وناشئة بقوة في الرياض، تقدم بطاقات ذكية ومنصة لإدارة مصروفات الشركات والمدفوعات للشركات المتوسطة والكبيرة في السعودية.",
       expectedQuestions: [
@@ -690,6 +690,37 @@ window.JOBS_DASHBOARD_DATA = {
         "ما المخرجات الرئيسية المطلوبة خلال مدة المشروع (6 شهور)؟"
       ],
       boostSkills: ["Service & Experience Design", "End-to-End Prototyping", "Accessibility (WCAG)"],
+      notes: ""
+    },
+    {
+      id: "jari-senior-pd",
+      title: "Senior Product Designer (UI/UX) - Remote",
+      company: "Jari Solutions (جاري — لصالح عميل)",
+      sector: "استشارات وتقنية · عن بُعد بالكامل (Remote)",
+      track: "product",
+      platform: "ZenATS (مؤكد الإرسال)",
+      appliedDate: "2026-12-04",
+      status: "submitted",
+      expectedSalary: "16,000 ريال",
+      url: "https://www.linkedin.com/jobs/view/4473626698/",
+      actionNote: "تقديم مؤكد على بوابة ZenATS بتاريخ 4 ديسمبر 2026 — تأكدي في أول مكالمة من اسم وقطاع العميل المستفيد لتوافق شرطك.",
+      aboutCompany:
+        "Jari Solutions شركة خدمات واستشارات تقنية مقرها الرياض توظّف هنا بالنيابة عن عميل لدور مصممة منتجات أولى عن بُعد بالكامل (Fully Remote) بأولوية للسعوديين.",
+      expectedQuestions: [
+        {
+          q: "كيف تديرين عملية تصميم المنتج كاملة عن بُعد (End-to-End Remote) مع فرق المنتج والمطورين؟",
+          a: "تنظيم ملفات Figma بوضوح (DesignOps والأرشفة كما في أمانة الرياض)، توثيق التدفقات والقرارات كتابياً، وتسليم مواصفات دقيقة مدعومة بفهمك لـ HTML/CSS/JS."
+        },
+        {
+          q: "كيف تستخدمين تحليلات المنتج (مثل Mixpanel / UXCam) بجانب أبحاث المستخدم؟",
+          a: "التحليلات الكمية تكشف «أين» يتعثر المستخدم أو ينسحب في الرحلة، والأبحاث النوعية (المقابلات وUX Audits) تكشف «لماذا» — ودمجهما يوجّه أولويات التحسين."
+        }
+      ],
+      questionsToAsk: [
+        "ما اسم أو قطاع العميل المستفيد من هذا الدور؟ (أول وأهم سؤال!)",
+        "ما حجم فريق التصميم والمنتج وهل يوجد Design System قائم؟"
+      ],
+      boostSkills: ["Figma Design Systems", "Product Analytics (Mixpanel / UXCam)", "Remote Async Design Collaboration"],
       notes: ""
     },
     {
