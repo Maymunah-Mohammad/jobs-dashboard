@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <title>لوحة متابعة الوظائف والتحضير للمقابلات — ميمونة الدغيثر</title>
+    <meta
+      name="description"
+      content="لوحة خاصة لمتابعة التقديمات الوظيفية، مدة التقديم، التحضير للمقابلات والأسئلة المتوقعة، وخطة المهارات والدورات."
+    />
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="256x256" href="./assets/favicon.png" />
+    <link
+      rel="preload"
+      href="./assets/fonts/thmanyahserifdisplay-Bold.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">تخطي إلى المحتوى الرئيسي</a>
+    <div class="top-accent-bar" aria-hidden="true"></div>
+
+    <!-- Header -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand-group">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <div>
+            <span class="brand-title">لوحة الوظائف والمقابلات</span>
+            <span class="brand-sub">ميمونة الدغيثر · الرياض</span>
+          </div>
+        </div>
+
+        <nav class="site-nav" aria-label="الأقسام الرئيسية">
+          <a class="nav-link is-active" href="#applications" data-section="applications">التقديمات</a>
+          <a class="nav-link" href="#prep-hub" data-section="prep-hub">التحضير للمقابلات</a>
+          <a class="nav-link" href="#skills-roadmap" data-section="skills-roadmap">المهارات والدورات</a>
+          <a class="nav-link" href="#priority-watch" data-section="priority-watch">الجهات المستهدفة</a>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="btn btn-primary btn-sm" id="openAddJobBtn">
+            <span aria-hidden="true">+</span>
+            <span>إضافة وظيفة</span>
+          </button>
+          <button type="button" class="btn btn-ghost btn-sm" id="exportDataBtn" title="تصدير نسخة احتياطية JSON">
+            تصدير
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+      <!-- Hero & Live Stats -->
+      <section class="hero-banner">
+        <div class="hero-orb hero-orb-1" aria-hidden="true"></div>
+        <div class="hero-orb hero-orb-2" aria-hidden="true"></div>
+        <div class="container">
+          <div class="hero-top">
+            <div>
+              <div class="pill-badge">
+                <span class="pulse-dot" aria-hidden="true"></span>
+                <span id="todayDateLabel">تحديث تلقائي لعدد أيام التقديم</span>
+              </div>
+              <h1 class="hero-title">متابعة التقديمات والاستعداد للمقابلات</h1>
+              <p class="hero-desc">
+                مرجعك اليومي لكل وظيفة قدّمتِ عليها ومن متى، مع الأسئلة المتوقعة وإجاباتك الجاهزة
+                المبنية على خبرتك، والمهارات والدورات اللي تعزّز فرصك وراتبك في الرياض.
+              </p>
+            </div>
+
+            <div class="quick-facts-card">
+              <div class="qf-head">
+                <span class="qf-tag">ثوابت التقديم المعتمدة</span>
+                <span class="qf-tag qf-tag-gold">فوري · الرياض</span>
+              </div>
+              <ul class="qf-list">
+                <li>
+                  <span class="qf-label">سبب ترك آخر عمل</span>
+                  <strong>انتهاء المشروع</strong>
+                </li>
+                <li>
+                  <span class="qf-label">فترة الإشعار</span>
+                  <strong>فوراً (Immediate)</strong>
+                </li>
+                <li>
+                  <span class="qf-label">آخر راتب / المستهدف</span>
+                  <strong>10,000 ← 15,000–18,000 ريال</strong>
+                </li>
+                <li>
+                  <span class="qf-label">البنوك المستهدفة</span>
+                  <strong>الإنماء · البلاد · D360 · stc · برق</strong>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- KPI Cards -->
+          <div class="stats-grid" id="statsGrid" aria-label="إحصائيات التقديمات">
+            <article class="stat-card">
+              <span class="stat-label">تم التقديم فعلياً</span>
+              <strong class="stat-value stat-violet" id="statSubmitted">0</strong>
+              <span class="stat-sub">تقديم مؤكد ومُرسل</span>
+            </article>
+            <article class="stat-card">
+              <span class="stat-label">جاهز للضغطة الأخيرة</span>
+              <strong class="stat-value stat-rose" id="statReady">0</strong>
+              <span class="stat-sub">معبّأ بانتظار تحقق أو دخول</span>
+            </article>
+            <article class="stat-card">
+              <span class="stat-label">مقابلات وعروض</span>
+              <strong class="stat-value stat-sky" id="statInterviews">0</strong>
+              <span class="stat-sub">حدّثي الحالة فور وصول تواصل</span>
+            </article>
+            <article class="stat-card">
+              <span class="stat-label">إجمالي الفرص المسجلة</span>
+              <strong class="stat-value stat-ink" id="statTotal">0</strong>
+              <span class="stat-sub" id="statOldest">يحسب أقدم تقديم تلقائياً</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 1: Applications Tracker -->
+      <section class="section" id="applications" aria-labelledby="applicationsHeading">
+        <div class="container">
+          <div class="section-head-row">
+            <div>
+              <p class="section-eyebrow">01 · سجل التقديمات</p>
+              <h2 class="section-title" id="applicationsHeading">وش قدمتِ عليه ومن متى؟</h2>
+            </div>
+
+            <div class="filter-bar">
+              <label class="search-box" aria-label="بحث في الوظائف">
+                <span class="search-icon" aria-hidden="true">⌕</span>
+                <input
+                  type="search"
+                  id="jobSearchInput"
+                  placeholder="ابحثي بالجهة أو المسمى أو المجال..."
+                  autocomplete="off"
+                />
+              </label>
+
+              <div class="filter-chips" role="group" aria-label="تصفية حسب الحالة" id="statusFilters">
+                <button type="button" class="filter-chip is-active" data-filter="all">الكل</button>
+                <button type="button" class="filter-chip" data-filter="submitted">تم التقديم</button>
+                <button type="button" class="filter-chip" data-filter="ready">جاهز للإرسال</button>
+                <button type="button" class="filter-chip" data-filter="interview">مقابلة / عرض</button>
+                <button type="button" class="filter-chip" data-filter="review">تحت المراجعة</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="jobs-grid" id="jobsGrid"></div>
+          <p class="empty-state" id="emptyJobsState" hidden>
+            لا توجد وظائف مطابقة لبحثك حالياً — جربي إزالة الفلتر أو البحث بكلمة أخرى.
+          </p>
+        </div>
+      </section>
+
+      <!-- Section 2: General & Priority Bank Interview Prep -->
+      <section class="section section-tinted" id="prep-hub" aria-labelledby="prepHubHeading">
+        <div class="container">
+          <div class="section-head">
+            <p class="section-eyebrow">02 · التحضير الذكي للمقابلات</p>
+            <h2 class="section-title" id="prepHubHeading">أسئلة مضمونة وإجابات جاهزة (مع تحضير البنوك المستهدفة)</h2>
+            <p class="section-lead">
+              لكل وظيفة في الجدول أعلاه زر <strong>«تحضير المقابلة»</strong> بأسئلة مخصصة لشركتها، وهنا
+              أهم الأسئلة الأساسية اللي تتكرر في كل مقابلة + بطاقات تحضير استباقية لمصرف الإنماء وبنك البلاد والبنوك الرقمية.
+            </p>
+          </div>
+
+          <!-- Core Universal Questions Accordion -->
+          <div class="universal-prep-grid" id="universalPrepGrid"></div>
+
+          <!-- Priority Banks Proactive Prep -->
+          <div class="subsection-head">
+            <h3 class="subsection-title">تحضير استباقي لأولوياتك البنكية (مصرف الإنماء · بنك البلاد · البنوك الرقمية)</h3>
+            <span class="subsection-line" aria-hidden="true"></span>
+          </div>
+          <div class="bank-prep-grid" id="bankPrepGrid"></div>
+        </div>
+      </section>
+
+      <!-- Section 3: Skills & Courses Roadmap -->
+      <section class="section" id="skills-roadmap" aria-labelledby="skillsHeading">
+        <div class="container">
+          <div class="section-head-row">
+            <div>
+              <p class="section-eyebrow">03 · التطوير ورفع الراتب</p>
+              <h2 class="section-title" id="skillsHeading">المهارات والدورات اللي تعزّز ملفك في الرياض</h2>
+              <p class="section-lead">
+                خارطة عملية مبنية على الفجوات اللي لاحظناها فعلياً في شروط التقديم اليوم (مثل أنظمة التصميم في Figma، رحلات البنوك الرقمية، وشهادات تجربة العميل والمصرفية الإسلامية).
+              </p>
+            </div>
+            <div class="filter-chips" role="group" aria-label="تصفية المسارات" id="trackFilters">
+              <button type="button" class="filter-chip is-active" data-track="all">كل المسارات</button>
+              <button type="button" class="filter-chip" data-track="cx">تجربة العميل والمستفيد (CX)</button>
+              <button type="button" class="filter-chip" data-track="product">تصميم المنتجات وFigma</button>
+              <button type="button" class="filter-chip" data-track="research">أبحاث المستخدم (UXR)</button>
+              <button type="button" class="filter-chip" data-track="banking">البنوك الإسلامية والرقمية</button>
+            </div>
+          </div>
+
+          <div class="roadmap-grid" id="roadmapGrid"></div>
+        </div>
+      </section>
+
+      <!-- Section 4: Priority Watchlist -->
+      <section class="section section-tinted" id="priority-watch" aria-labelledby="watchHeading">
+        <div class="container">
+          <div class="section-head">
+            <p class="section-eyebrow">04 · قائمة المراقبة التلقائية</p>
+            <h2 class="section-title" id="watchHeading">الجهات المستهدفة (تُفحص تلقائياً الأحد – الخميس 10 صباحاً)</h2>
+            <p class="section-lead">
+              روابط مباشرة لبوابات التوظيف الرسمية للبنوك الإسلامية والرقمية والجهات غير الترفيهية الأعلى راتباً في الرياض.
+            </p>
+          </div>
+          <div class="watchlist-grid" id="watchlistGrid"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-copy">لوحة خاصة بـ ميمونة الدغيثر · محفوظة محلياً في المتصفح مع إمكانية التصدير</p>
+        <div class="footer-actions">
+          <a class="footer-link" href="https://maymunah-aldeghaither-portfolio.up.railway.app/" target="_blank" rel="noopener noreferrer">
+            البورتفوليو التفاعلي ↗
+          </a>
+          <span class="footer-dot" aria-hidden="true">·</span>
+          <button type="button" class="footer-reset-btn" id="resetDataBtn">استعادة البيانات الافتراضية</button>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Interview Prep Modal -->
+    <div class="modal" id="prepModal" role="dialog" aria-modal="true" aria-labelledby="prepModalTitle" hidden>
+      <div class="modal-backdrop" data-close-modal="prepModal"></div>
+      <div class="modal-sheet" tabindex="-1" id="prepModalSheet">
+        <div class="modal-header">
+          <div>
+            <span class="modal-eyebrow" id="prepModalOrg"></span>
+            <h2 class="modal-title" id="prepModalTitle"></h2>
+          </div>
+          <button type="button" class="modal-close" data-close-modal="prepModal" aria-label="إغلاق نافذة التحضير">
+            ✕
+          </button>
+        </div>
+        <div class="modal-body" id="prepModalBody"></div>
+      </div>
+    </div>
+
+    <!-- Add New Job Modal -->
+    <div class="modal" id="addJobModal" role="dialog" aria-modal="true" aria-labelledby="addJobTitle" hidden>
+      <div class="modal-backdrop" data-close-modal="addJobModal"></div>
+      <div class="modal-sheet modal-sheet-sm" tabindex="-1" id="addJobSheet">
+        <div class="modal-header">
+          <div>
+            <span class="modal-eyebrow">تقديم جديد</span>
+            <h2 class="modal-title" id="addJobTitle">إضافة وظيفة إلى سجل المتابعة</h2>
+          </div>
+          <button type="button" class="modal-close" data-close-modal="addJobModal" aria-label="إغلاق">
+            ✕
+          </button>
+        </div>
+        <form class="modal-body form-stack" id="addJobForm">
+          <div class="form-row-2">
+            <label class="field">
+              <span>المسمى الوظيفي *</span>
+              <input type="text" name="title" required placeholder="مثال: أخصائية تجربة العميل" />
+            </label>
+            <label class="field">
+              <span>الجهة / الشركة *</span>
+              <input type="text" name="company" required placeholder="مثال: مصرف الإنماء" />
+            </label>
+          </div>
+          <div class="form-row-2">
+            <label class="field">
+              <span>تاريخ التقديم *</span>
+              <input type="date" name="appliedDate" required id="newJobDate" />
+            </label>
+            <label class="field">
+              <span>الحالة</span>
+              <select name="status">
+                <option value="submitted">تم التقديم</option>
+                <option value="ready">جاهز للإرسال</option>
+                <option value="review">تحت المراجعة</option>
+                <option value="interview">مقابلة</option>
+                <option value="offer">عرض وظيفي</option>
+              </select>
+            </label>
+          </div>
+          <div class="form-row-2">
+            <label class="field">
+              <span>المسار / المجال</span>
+              <select name="track">
+                <option value="cx">تجربة العميل والمستفيد (CX)</option>
+                <option value="product">تصميم المنتجات (UI/UX)</option>
+                <option value="research">أبحاث المستخدم (UXR)</option>
+                <option value="banking">البنوك الإسلامية والرقمية</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>الراتب المتوقع المسجّل</span>
+              <input type="text" name="salary" placeholder="مثال: 16,000 ريال" />
+            </label>
+          </div>
+          <label class="field">
+            <span>رابط الوظيفة (اختياري)</span>
+            <input type="url" name="url" dir="ltr" placeholder="https://..." />
+          </label>
+          <label class="field">
+            <span>نبذة سريعة عن الجهة أو ملاحظاتك</span>
+            <textarea name="notes" rows="3" placeholder="وش تعرفين عن الجهة أو ملاحظات التقديم..."></textarea>
+          </label>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">حفظ الوظيفة</button>
+            <button type="button" class="btn btn-ghost" data-close-modal="addJobModal">إلغاء</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+    <script src="./data.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>

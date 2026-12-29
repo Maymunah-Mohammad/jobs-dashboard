@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <!-- Deep Velvet-Plum base -->
+    <linearGradient id="plumBase" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#281C44" />
+      <stop offset="100%" stop-color="#130D22" />
+    </linearGradient>
+
+    <!-- Soft Rose-Peach aura -->
+    <radialGradient id="roseAura" cx="78%" cy="22%" r="54%">
+      <stop offset="0%" stop-color="#EF9C7F" stop-opacity="0.34" />
+      <stop offset="55%" stop-color="#D96B90" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#D96B90" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Soft Sky-Violet aura -->
+    <radialGradient id="skyAura" cx="20%" cy="84%" r="52%">
+      <stop offset="0%" stop-color="#8CC7EA" stop-opacity="0.32" />
+      <stop offset="60%" stop-color="#5E43B8" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#5E43B8" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Luminous Butter-Peach main orb -->
+    <linearGradient id="orbWarm" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#FFF4CF" />
+      <stop offset="48%" stop-color="#F6D57A" />
+      <stop offset="100%" stop-color="#EE9692" />
+    </linearGradient>
+
+    <!-- Translucent Sky-Violet overlapping orb -->
+    <linearGradient id="orbCool" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9BD2F5" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#7B62D6" stop-opacity="0.86" />
+    </linearGradient>
+
+    <clipPath id="squircle">
+      <rect x="2" y="2" width="60" height="60" rx="16" ry="16" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#squircle)">
+    <rect x="2" y="2" width="60" height="60" fill="url(#plumBase)" />
+    <rect x="2" y="2" width="60" height="60" fill="url(#roseAura)" />
+    <rect x="2" y="2" width="60" height="60" fill="url(#skyAura)" />
+
+    <!-- Delicate geometric orbit ring -->
+    <circle
+      cx="32"
+      cy="32"
+      r="21"
+      fill="none"
+      stroke="#FFFFFF"
+      stroke-opacity="0.13"
+      stroke-width="1"
+    />
+
+    <!-- Minimalist overlapping geometric forms (zero stars) -->
+    <circle cx="26.5" cy="34.5" r="13" fill="url(#orbCool)" />
+    <circle cx="37.5" cy="29.5" r="13" fill="url(#orbWarm)" fill-opacity="0.94" />
+  </g>
+
+  <!-- Subtle crisp border -->
+  <rect
+    x="2.5"
+    y="2.5"
+    width="59"
+    height="59"
+    rx="15.5"
+    ry="15.5"
+    fill="none"
+    stroke="#FFFFFF"
+    stroke-opacity="0.18"
+    stroke-width="1.2"
+  />
+</svg>
