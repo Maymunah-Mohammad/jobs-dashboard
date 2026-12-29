@@ -542,12 +542,12 @@ window.JOBS_DASHBOARD_DATA = {
       company: "Robusta",
       sector: "استشارات وتطوير رقمي · الرياض (حضوري)",
       track: "research",
-      platform: "Indeed Easily Apply",
+      platform: "Indeed SmartApply",
       appliedDate: "2026-12-29",
-      status: "ready",
+      status: "submitted",
       expectedSalary: "15,000 ريال",
       url: "https://sa.indeed.com/viewjob?jk=10e4ed5f450ef51a",
-      actionNote: "جاهز للتقديم السريع عبر Indeed بملفك المحدث (مفتوح حالياً في التبويب بانتظار تحقق Cloudflare).",
+      actionNote: "تم إرسال التقديم وتأكيده في سجل Indeed Applied.",
       aboutCompany:
         "Robusta شركة تقنية واستشارات تحول رقمي إقليمية تعمل مع جهات كبرى في السعودية ومصر على بناء وتطوير المنتجات الرقمية وتجربة المستخدم.",
       expectedQuestions: [
@@ -563,43 +563,17 @@ window.JOBS_DASHBOARD_DATA = {
       notes: ""
     },
     {
-      id: "peopledynamics-p3o",
-      title: "P3O Officer – Customer Experience (CX) Portfolio",
-      company: "People Dynamics",
-      sector: "حوكمة ومحفظة مشاريع CX · الرياض (دوام كامل)",
-      track: "cx",
-      platform: "Indeed Easily Apply",
-      appliedDate: "2026-12-29",
-      status: "ready",
-      expectedSalary: "12,000 ريال",
-      url: "https://sa.indeed.com/viewjob?jk=1f0a37623b9f9080",
-      actionNote: "جاهز للتقديم السريع عبر Indeed (النطاق المعلن 10,000 – 12,000 ريال) — خبرتك في سجل المخاطر والأرشفة بأمانة الرياض تخدم هذا الدور بقوة!",
-      aboutCompany:
-        "دور حوكمة ومكتب مشاريع/محافظ (P3O = Portfolio, Programme and Project Offices) مخصص لمحفظة مبادرات تجربة العميل (CX Portfolio) — يجمع بين متابعة المبادرات والمخاطر والحوكمة وفهم تجربة العميل.",
-      expectedQuestions: [
-        {
-          q: "ما خبرتك في الحوكمة وتوثيق المخاطر ومتابعة مخرجات فرق التجربة الرقمية؟",
-          a: "نقطة قوة جاهزة من سيرتك! تحدثي مباشرة عن دورك في أمانة منطقة الرياض في توثيق وصيانة سجل المخاطر (Risk Register) وبناء أرشيف إدارة التجربة الرقمية لدعم الحوكمة واستمرارية الخدمات."
-        }
-      ],
-      questionsToAsk: [
-        "ما أبرز المبادرات الحالية ضمن محفظة تجربة العميل (CX Portfolio) وما أدوات المتابعة المستخدمة؟"
-      ],
-      boostSkills: ["PMO / P3O Governance & Risk Registers", "CX Portfolio KPIs", "Reporting & Dashboards"],
-      notes: ""
-    },
-    {
       id: "innovationteam-uiux",
       title: "Senior UI/UX & Graphic Designer",
       company: "InnovationTeam",
       sector: "استشارات وتحول رقمي · الرياض (دوام كامل)",
       track: "product",
-      platform: "Indeed Easily Apply",
+      platform: "Indeed SmartApply",
       appliedDate: "2026-12-29",
-      status: "ready",
-      expectedSalary: "18,000 ريال",
+      status: "submitted",
+      expectedSalary: "16,000 ريال",
       url: "https://sa.indeed.com/viewjob?jk=d4ca8448a979338b",
-      actionNote: "جاهز للتقديم السريع عبر Indeed بملفك المحدث.",
+      actionNote: "تم إرسال التقديم وتأكيده عبر Indeed SmartApply (الراتب المتوقع 16,000 ريال).",
       aboutCompany:
         "شركة تقنية واستشارات رقمية في الرياض تطور تطبيقات ومنصات رقمية لعملاء محليين وإقليميين وتبحث عن مصممة أولى تجمع بين UI/UX والهوية البصرية.",
       expectedQuestions: [
@@ -620,12 +594,12 @@ window.JOBS_DASHBOARD_DATA = {
       company: "Müller's Solutions",
       sector: "استشارات وتشغيل تقني · الرياض",
       track: "product",
-      platform: "Indeed Easily Apply",
+      platform: "Indeed SmartApply",
       appliedDate: "2026-12-29",
-      status: "ready",
-      expectedSalary: "18,000 ريال",
+      status: "submitted",
+      expectedSalary: "16,000 ريال",
       url: "https://sa.indeed.com/viewjob?jk=1a5490bf11a7ec9a",
-      actionNote: "جاهز للتقديم السريع عبر Indeed بملفك المحدث (تأكدي في المقابلة من طبيعة الجهة المستفيدة لتوافق شرطك).",
+      actionNote: "تم إرسال التقديم وتأكيده عبر Indeed SmartApply (الراتب المتوقع 16,000 ريال — تأكدي في المقابلة من طبيعة الجهة المستفيدة).",
       aboutCompany:
         "شركة استشارات وحلول تقنية تشغّل وتوظف كفاءات تصميم وتجربة مستخدم لمشاريع رقمية كبرى في الرياض.",
       expectedQuestions: [
@@ -646,12 +620,12 @@ window.JOBS_DASHBOARD_DATA = {
       company: "Müller's Solutions",
       sector: "استشارات وتشغيل تقني · الرياض",
       track: "product",
-      platform: "Indeed Easily Apply",
+      platform: "Indeed SmartApply (معبّأ بانتظار reCAPTCHA)",
       appliedDate: "2026-12-29",
       status: "ready",
       expectedSalary: "18,000 ريال",
       url: "https://sa.indeed.com/viewjob?jk=93ef7ed63b23c5a0",
-      actionNote: "جاهز للتقديم السريع عبر Indeed بملفك المحدث.",
+      actionNote: "معبّأ ومفتوح في التبويب على صفحة المراجعة الأخيرة — فقط اضغطي مربع التحقق (reCAPTCHA) ثم Submit your application.",
       aboutCompany:
         "دور قيادة فريق تجربة المستخدم (UX Team Lead) لمشاريع رقمية في الرياض عبر شركة Müller's Solutions.",
       expectedQuestions: [
@@ -672,12 +646,12 @@ window.JOBS_DASHBOARD_DATA = {
       company: "Müller's Solutions",
       sector: "استشارات وتشغيل تقني · الرياض",
       track: "cx",
-      platform: "Indeed Easily Apply",
+      platform: "Indeed SmartApply",
       appliedDate: "2026-12-29",
-      status: "ready",
+      status: "submitted",
       expectedSalary: "15,000 ريال",
       url: "https://sa.indeed.com/viewjob?jk=bfe880b833acd316",
-      actionNote: "جاهز للتقديم السريع عبر Indeed بملفك المحدث.",
+      actionNote: "تم إرسال التقديم وتأكيده عبر Indeed SmartApply (الراتب المتوقع 15,000 ريال).",
       aboutCompany:
         "دور أخصائية تجربة عميل (CX Specialist) ضمن مشاريع Müller's Solutions في الرياض.",
       expectedQuestions: [
@@ -698,12 +672,12 @@ window.JOBS_DASHBOARD_DATA = {
       company: "Müller's Solutions",
       sector: "استشارات وتشغيل تقني · الرياض (مشروع 6 شهور)",
       track: "product",
-      platform: "Indeed Easily Apply",
+      platform: "Indeed SmartApply (معبّأ بانتظار reCAPTCHA)",
       appliedDate: "2026-12-29",
       status: "ready",
-      expectedSalary: "18,000 ريال",
+      expectedSalary: "16,000 ريال",
       url: "https://sa.indeed.com/viewjob?jk=0b93e2e6f5a4675d",
-      actionNote: "جاهز للتقديم السريع عبر Indeed بملفك المحدث.",
+      actionNote: "معبّأ ومفتوح في التبويب على صفحة المراجعة الأخيرة — فقط اضغطي مربع التحقق (reCAPTCHA) ثم Submit your application.",
       aboutCompany:
         "مشروع تصميم تجربة (Experience Designer) لمدة 6 شهور في الرياض يجمع بين تصميم الخدمات وتجربة المستخدم والواجهات.",
       expectedQuestions: [
