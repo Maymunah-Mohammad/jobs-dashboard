@@ -511,12 +511,12 @@ window.JOBS_DASHBOARD_DATA = {
       company: "مدار (Madar — مملوكة لشركة علم Elm)",
       sector: "لوجستيات رقمية تابعة لعلم · الرياض",
       track: "cx",
-      platform: "Indeed SmartApply (معبّأ بانتظار reCAPTCHA)",
+      platform: "Indeed SmartApply",
       appliedDate: "2026-12-29",
-      status: "ready",
+      status: "submitted",
       expectedSalary: "18,000 ريال",
       url: "https://sa.indeed.com/viewjob?jk=7b89b032645f7531",
-      actionNote: "تمت تعبئة النموذج بالكامل حتى صفحة المراجعة الأخيرة في تبويب Indeed — فقط اضغطي «I'm not a robot» ثم Submit your application.",
+      actionNote: "تم إرسال التقديم بنجاح عبر Indeed SmartApply.",
       aboutCompany:
         "منصة مدار الرقمية للخدمات اللوجستية مملوكة لشركة علم (Elm) الرائدة في التحول الرقمي بالسعودية، وتدير رحلات الشحن الرقمي وتجربة العملاء والشركات في قطاع النقل واللوجستيات.",
       expectedQuestions: [
@@ -534,6 +534,188 @@ window.JOBS_DASHBOARD_DATA = {
         "كيف يتعاون فريق CX مع فريق المنتج والتصميم داخل مدار وعلم؟"
       ],
       boostSkills: ["B2B Logistics CX", "Journey Mapping", "CSAT / NPS & CRM Analytics", "شهادة CCXP"],
+      notes: ""
+    },
+    {
+      id: "robusta-uxr",
+      title: "UX Researcher (3 Months Extendable)",
+      company: "Robusta",
+      sector: "استشارات وتطوير رقمي · الرياض (حضوري)",
+      track: "research",
+      platform: "Indeed Easily Apply",
+      appliedDate: "2026-12-29",
+      status: "ready",
+      expectedSalary: "15,000 ريال",
+      url: "https://sa.indeed.com/viewjob?jk=10e4ed5f450ef51a",
+      actionNote: "جاهز للتقديم السريع عبر Indeed بملفك المحدث (مفتوح حالياً في التبويب بانتظار تحقق Cloudflare).",
+      aboutCompany:
+        "Robusta شركة تقنية واستشارات تحول رقمي إقليمية تعمل مع جهات كبرى في السعودية ومصر على بناء وتطوير المنتجات الرقمية وتجربة المستخدم.",
+      expectedQuestions: [
+        {
+          q: "كيف تنجزين دراسة بحثية مؤثرة ضمن عقد قصير (3 شهور) وتُظهرين نتائج ملموسة سريعاً؟",
+          a: "التركيز على Rapid UX Research: خطة بحث مضغوطة من أول أسبوع، اختبارات قابلية استخدام سريعة (5–8 مستخدمين) وتقييم استدلالي وتدقيق WCAG لتقديم أولويات تحسين واضحة قبل نهاية الشهر الأول."
+        }
+      ],
+      questionsToAsk: [
+        "ما طبيعة المنتج والعميل الذي سيُنفّذ له البحث خلال الـ 3 شهور، وما فرص تمديد العقد؟"
+      ],
+      boostSkills: ["Rapid UX Research", "Usability Testing", "Stakeholder Readouts"],
+      notes: ""
+    },
+    {
+      id: "peopledynamics-p3o",
+      title: "P3O Officer – Customer Experience (CX) Portfolio",
+      company: "People Dynamics",
+      sector: "حوكمة ومحفظة مشاريع CX · الرياض (دوام كامل)",
+      track: "cx",
+      platform: "Indeed Easily Apply",
+      appliedDate: "2026-12-29",
+      status: "ready",
+      expectedSalary: "12,000 ريال",
+      url: "https://sa.indeed.com/viewjob?jk=1f0a37623b9f9080",
+      actionNote: "جاهز للتقديم السريع عبر Indeed (النطاق المعلن 10,000 – 12,000 ريال) — خبرتك في سجل المخاطر والأرشفة بأمانة الرياض تخدم هذا الدور بقوة!",
+      aboutCompany:
+        "دور حوكمة ومكتب مشاريع/محافظ (P3O = Portfolio, Programme and Project Offices) مخصص لمحفظة مبادرات تجربة العميل (CX Portfolio) — يجمع بين متابعة المبادرات والمخاطر والحوكمة وفهم تجربة العميل.",
+      expectedQuestions: [
+        {
+          q: "ما خبرتك في الحوكمة وتوثيق المخاطر ومتابعة مخرجات فرق التجربة الرقمية؟",
+          a: "نقطة قوة جاهزة من سيرتك! تحدثي مباشرة عن دورك في أمانة منطقة الرياض في توثيق وصيانة سجل المخاطر (Risk Register) وبناء أرشيف إدارة التجربة الرقمية لدعم الحوكمة واستمرارية الخدمات."
+        }
+      ],
+      questionsToAsk: [
+        "ما أبرز المبادرات الحالية ضمن محفظة تجربة العميل (CX Portfolio) وما أدوات المتابعة المستخدمة؟"
+      ],
+      boostSkills: ["PMO / P3O Governance & Risk Registers", "CX Portfolio KPIs", "Reporting & Dashboards"],
+      notes: ""
+    },
+    {
+      id: "innovationteam-uiux",
+      title: "Senior UI/UX & Graphic Designer",
+      company: "InnovationTeam",
+      sector: "استشارات وتحول رقمي · الرياض (دوام كامل)",
+      track: "product",
+      platform: "Indeed Easily Apply",
+      appliedDate: "2026-12-29",
+      status: "ready",
+      expectedSalary: "18,000 ريال",
+      url: "https://sa.indeed.com/viewjob?jk=d4ca8448a979338b",
+      actionNote: "جاهز للتقديم السريع عبر Indeed بملفك المحدث.",
+      aboutCompany:
+        "شركة تقنية واستشارات رقمية في الرياض تطور تطبيقات ومنصات رقمية لعملاء محليين وإقليميين وتبحث عن مصممة أولى تجمع بين UI/UX والهوية البصرية.",
+      expectedQuestions: [
+        {
+          q: "كيف تحافظين على الجمال البصري للواجهة بدون التضحية بسهولة الاستخدام والوصولية؟",
+          a: "موقع بورتفوليوك الجديد وملفك الـ PDF أفضل برهان حي! يجمع بين هوية بصرية فاخرة وألوان متناغمة مع التزام كامل بالتباين والوصولية WCAG."
+        }
+      ],
+      questionsToAsk: [
+        "ما نسبة العمل بين تصميم المنتجات الرقمية (UI/UX) مقابل التصاميم الجرافيكية؟"
+      ],
+      boostSkills: ["Visual Polish & Brand Systems", "Figma Prototyping", "Bilingual RTL/LTR UI"],
+      notes: ""
+    },
+    {
+      id: "mullers-senior-uxui",
+      title: "Senior UX/UI Designer",
+      company: "Müller's Solutions",
+      sector: "استشارات وتشغيل تقني · الرياض",
+      track: "product",
+      platform: "Indeed Easily Apply",
+      appliedDate: "2026-12-29",
+      status: "ready",
+      expectedSalary: "18,000 ريال",
+      url: "https://sa.indeed.com/viewjob?jk=1a5490bf11a7ec9a",
+      actionNote: "جاهز للتقديم السريع عبر Indeed بملفك المحدث (تأكدي في المقابلة من طبيعة الجهة المستفيدة لتوافق شرطك).",
+      aboutCompany:
+        "شركة استشارات وحلول تقنية تشغّل وتوظف كفاءات تصميم وتجربة مستخدم لمشاريع رقمية كبرى في الرياض.",
+      expectedQuestions: [
+        {
+          q: "كيف تتكيفين سريعاً عند الانضمام لمشروع قائم مع عميل جديد؟",
+          a: "خبرتك في العمل التعاقدي عبر SlneeIT مع أمانة منطقة الرياض تثبت قدرتك على الاندماج السريع، وفهم متطلبات محللي الأعمال، وتسليم شاشات وتدقيقات عالية الجودة."
+        }
+      ],
+      questionsToAsk: [
+        "في أي قطاع يعمل المشروع أو الجهة المستفيدة من هذا الدور؟"
+      ],
+      boostSkills: ["Client Discovery & Audits", "Figma Design Systems", "WCAG Compliance"],
+      notes: ""
+    },
+    {
+      id: "mullers-ux-lead",
+      title: "UX Team Lead",
+      company: "Müller's Solutions",
+      sector: "استشارات وتشغيل تقني · الرياض",
+      track: "product",
+      platform: "Indeed Easily Apply",
+      appliedDate: "2026-12-29",
+      status: "ready",
+      expectedSalary: "18,000 ريال",
+      url: "https://sa.indeed.com/viewjob?jk=93ef7ed63b23c5a0",
+      actionNote: "جاهز للتقديم السريع عبر Indeed بملفك المحدث.",
+      aboutCompany:
+        "دور قيادة فريق تجربة المستخدم (UX Team Lead) لمشاريع رقمية في الرياض عبر شركة Müller's Solutions.",
+      expectedQuestions: [
+        {
+          q: "كيف تنظّمين عمل فريق UX وتضمنين توحيد الجودة بين المصممين؟",
+          a: "تأسيس DesignOps واضح: أرشيف مخرجات منظم، مراجعات تصميم دورية، وقائمة فحص للوصولية WCAG قبل التسليم للمطورين."
+        }
+      ],
+      questionsToAsk: [
+        "كم عدد المصممين في الفريق وما أبرز مخرجات المشروع الحالية؟"
+      ],
+      boostSkills: ["DesignOps & Governance", "Team Mentoring", "Stakeholder Management"],
+      notes: ""
+    },
+    {
+      id: "mullers-cx-specialist",
+      title: "Customer Experience Specialist",
+      company: "Müller's Solutions",
+      sector: "استشارات وتشغيل تقني · الرياض",
+      track: "cx",
+      platform: "Indeed Easily Apply",
+      appliedDate: "2026-12-29",
+      status: "ready",
+      expectedSalary: "15,000 ريال",
+      url: "https://sa.indeed.com/viewjob?jk=bfe880b833acd316",
+      actionNote: "جاهز للتقديم السريع عبر Indeed بملفك المحدث.",
+      aboutCompany:
+        "دور أخصائية تجربة عميل (CX Specialist) ضمن مشاريع Müller's Solutions في الرياض.",
+      expectedQuestions: [
+        {
+          q: "كيف تحولين ملاحظات العملاء إلى خطة تحسين قابلة للقياس؟",
+          a: "جمع الملاحظات وتحليل تكرارها (Smart NASA + أمانة الرياض)، ربطها برحلة العميل، وتحديد مؤشر قياس قبل وبعد التحسين."
+        }
+      ],
+      questionsToAsk: [
+        "ما القطاع الذي يتبع له المشروع المستهدف لهذا الدور؟"
+      ],
+      boostSkills: ["Journey Mapping", "Voice of Customer (VoC)", "CSAT / NPS"],
+      notes: ""
+    },
+    {
+      id: "mullers-senior-exp-designer",
+      title: "Senior Experience Designer (6 Month Project)",
+      company: "Müller's Solutions",
+      sector: "استشارات وتشغيل تقني · الرياض (مشروع 6 شهور)",
+      track: "product",
+      platform: "Indeed Easily Apply",
+      appliedDate: "2026-12-29",
+      status: "ready",
+      expectedSalary: "18,000 ريال",
+      url: "https://sa.indeed.com/viewjob?jk=0b93e2e6f5a4675d",
+      actionNote: "جاهز للتقديم السريع عبر Indeed بملفك المحدث.",
+      aboutCompany:
+        "مشروع تصميم تجربة (Experience Designer) لمدة 6 شهور في الرياض يجمع بين تصميم الخدمات وتجربة المستخدم والواجهات.",
+      expectedQuestions: [
+        {
+          q: "ما الفرق بين مصمم الواجهات (UI) ومصمم التجربة الشاملة (Experience Designer)؟",
+          a: "مصمم التجربة يغطي الصورة الكاملة من البحث وفهم احتياج المستفيد وتدفق الخدمة (End-to-End Journey) وحتى تصميم الواجهات والتأكد من سهولة الوصولية."
+        }
+      ],
+      questionsToAsk: [
+        "ما المخرجات الرئيسية المطلوبة خلال مدة المشروع (6 شهور)؟"
+      ],
+      boostSkills: ["Service & Experience Design", "End-to-End Prototyping", "Accessibility (WCAG)"],
       notes: ""
     },
     {
