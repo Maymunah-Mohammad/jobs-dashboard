@@ -1,6 +1,44 @@
 window.JOBS_DASHBOARD_DATA = {
   jobs: [
     {
+      id: "tawteini-retail-uiux",
+      title: "أخصائي تجربة واجهة المستخدم (UI/UX Specialist)",
+      company: "شركة قطاع بيع وتجزئة (إعلان @Tawteini على X)",
+      sector: "البيع والتجزئة · الرياض (حضوري بدوام كامل)",
+      track: "product",
+      platform: "البريد الإلكتروني (Gmail — مرفق CV + Portfolio)",
+      appliedDate: "2026-12-31",
+      status: "submitted",
+      expectedSalary: "15,000 – 16,000 ريال",
+      url: "https://x.com/Tawteini/status/2138358897190797611",
+      actionNote: "تم الإرسال مباشرة من بريدك (Gmail) إلى tele2030jpc@gmail.com مع السيرة الذاتية والبورتفوليو الإنجليزي — تأكدي عند التواصل من اسم الشركة الرسمي قبل مشاركة أي بيانات شخصية.",
+      aboutCompany:
+        "شركة غير مسماة في قطاع البيع والتجزئة بمدينة الرياض أعلنت عبر حساب توطيني (@Tawteini) عن 11 فرصة وظيفية منها «أخصائي تجربة واجهة المستخدم» بخبرة 3 سنوات ودوام كامل حضوري.",
+      expectedQuestions: [
+        {
+          q: "كيف تحسنين تجربة التسوق والشراء (Checkout & Product Discovery) في تطبيقات ومواقع التجزئة؟",
+          a: "تقليل خطوات إتمام الطلب، وضوح الأسعار وتكاليف التوصيل من البداية، بحث وفلاتر سريعة، وتجربة عربية RTL متقنة ومتوافقة مع الوصولية WCAG."
+        },
+        {
+          q: "كيف تربطين بين شكاوى العملاء في البيع والتجزئة وتحديث واجهة التطبيق أو الموقع؟",
+          a: "اربطي خبرتك كـ CX Manager في Smart NASA (تحليل شكاوى العملاء وما بعد البيع) مع تدقيقات UX وأبحاث المستخدم في أمانة الرياض."
+        }
+      ],
+      questionsToAsk: [
+        "ما الاسم الرسمي للشركة وما أبرز منتجاتها الرقمية في قطاع البيع والتجزئة؟",
+        "ما حجم فريق التصميم والمنتج، وما أهم مشروع ستبدأ به أخصائية UI/UX؟"
+      ],
+      boostSkills: ["E-Commerce & Retail UX Flows", "Checkout Conversion Optimization", "Figma Systems & Mobile-First UI"],
+      submittedDetails: [
+        { label: "البريد المرسل إليه", value: "tele2030jpc@gmail.com (من wr.maymunah@gmail.com)" },
+        { label: "عنوان الرسالة", value: "أخصائي تجربة واجهة المستخدم — ميمونة الدغيثر" },
+        { label: "الملفات المرفقة", value: "Maymunah-Aldeghaither-CV.pdf + Maymunah-Aldeghaither-Portfolio-2026-EN.pdf" },
+        { label: "ملخص النص المرسل", value: "التقديم على مسمى أخصائي تجربة واجهة المستخدم بالرياض، بكالوريوس علوم حاسب بمرتبة الشرف، خبرة UI/UX وأبحاث وتدقيق والوصولية WCAG وDesignOps (أمانة الرياض)، المباشرة فوراً + رابط البورتفوليو ولينكدإن.", wide: true },
+        { label: "تأكيد الإرسال", value: "Email with attachment sent (31 ديسمبر 2026)", wide: true }
+      ],
+      notes: ""
+    },
+    {
       id: "gov-bx-manager",
       title: "Beneficiary Experience Manager",
       company: "جهة حكومية (Confidential Government)",
