@@ -532,7 +532,7 @@ window.JOBS_DASHBOARD_DATA = {
       status: "submitted",
       expectedSalary: "18,000 ريال",
       url: "https://careers.learnatnoon.com/jobs/8527951-principal-product-designer",
-      actionNote: "نظام نون أكّد أن بريدك مسجّل بالفعل على هذا الشاغر (You already applied) — أفضل خطوة الآن إرسال رسالة قصيرة مباشرة على LinkedIn لمدير المنتج أو التوظيف في نون مع رابط بورتفوليوك الجديد و«سُومي» و«تحدي الوصولية»!",
+      actionNote: "بوابة نون أكدت تسجيل تقديمك مسبقاً + تم إرسال 4 رسائل مباشرة/دعوات مخصصة على LinkedIn بنجاح بتاريخ 30 ديسمبر 2026 لفريق نون (Nawar Alhaddad، Shivam Pandey، Noor Andejani، Abdulaziz Alsaeed).",
       aboutCompany:
         "أكاديمية نون شركة تقنية تعليم سعودية (Series B) تشغّل برنامج Noon Track داخل المدارس لطلاب الثانوي (15–17 سنة) للتحضير للقدرات والتحصيلي عبر تطبيق طلابي ومعلم ذكاء اصطناعي وأنشطة وألعاب وتحديات تعليمية.",
       expectedQuestions: [
@@ -555,11 +555,11 @@ window.JOBS_DASHBOARD_DATA = {
       ],
       boostSkills: ["AI-Native Prototyping in Code", "Mobile-First EdTech & Gamification", "A/B Experimentation & Learning Metrics", "Field Research in Saudi Schools"],
       submittedDetails: [
-        { label: "حالة البوابة الرسمية", value: "careers.learnatnoon.com أكّد: You already applied for this job (ملفك مسجل مسبقاً لديهم)" },
-        { label: "رسالة Nawar Alhaddad (Head of Experience)", value: "رسالة مباشرة (Free Message) بالإنجليزي: تحديث بالبورتفوليو الجديد + ربط علوم الحاسب وتدريس جامعة نورة + منتجين حيّين (Accessibility Challenge و Sumi) + أبحاث أمانة الرياض.", wide: true },
-        { label: "ملاحظة Shivam Pandey (Tech/Design Recruiter)", value: "Connect + Note: Hi Shivam, I applied for Principal Product Designer at Noon & rebuilt my portfolio. Riyadh-based Saudi Product Designer (CS Honors) building AI-native EdTech & learning games in code. Updated portfolio link.", wide: true },
-        { label: "ملاحظة Noor Andejani (Experience Design Manager)", value: "Connect + Note بالعربي: تعريف بميمونة الدغيثر + التقديم على Principal Product Designer + مشاركة البورتفوليو الجديد (لعبة تعليمية وتطبيق تعليمي عربي).", wide: true },
-        { label: "ملاحظة Abdulaziz Alsaeed (Co-Founder & COO)", value: "Connect + Note بالعربي (بصياغة صادقة مباشرة): تعريف بميمونة الدغيثر (علوم حاسب ومصممة منتجات بالرياض) + بناء تطبيقات وألعاب تعليمية بالذكاء الاصطناعي والكود + رابط البورتفوليو الجديد.", wide: true }
+        { label: "حالة البوابة الرسمية", value: "careers.learnatnoon.com أكّد: You already applied for this job" },
+        { label: "✅ Nawar Alhaddad (Head of Experience) — Free Message", value: "أُرسلت كاملة (30 ديسمبر 2026 · 11:48 ص) بالعنوان: Principal Product Designer — Updated Portfolio & Shipped EdTech Work، متضمنة روابط Accessibility Challenge و Sumi والبورتفوليو الجديد.", wide: true },
+        { label: "✅ Shivam Pandey (Tech/Design Recruiter) — Connect + Note", value: "أُرسلت (Pending · 30 ديسمبر 2026): Hi Shivam, applied for Principal Product Designer at Noon & rebuilt my portfolio (Riyadh CS/Product Designer, AI-native EdTech apps): https://maymunah-aldeghaither-portfolio.up.railway.app/", wide: true },
+        { label: "✅ Noor Andejani (Experience Design Manager) — Connect + Note", value: "أُرسلت (Pending · 30 ديسمبر 2026): السلام عليكم أ. نور، أنا ميمونة الدغيثر مصممة منتجات بالرياض. قدمت على Principal Product Designer بنون وأشاركك بورتفوليوي الجديد: https://maymunah-aldeghaither-portfolio.up.railway.app/", wide: true },
+        { label: "✅ Abdulaziz Alsaeed (Co-Founder & COO) — Connect + Note", value: "أُرسلت (Pending · 30 ديسمبر 2026): السلام عليكم أ. عبدالعزيز، أنا ميمونة الدغيثر (علوم حاسب ومصممة منتجات بالرياض)، قدمت على Principal Product Designer بنون: https://maymunah-aldeghaither-portfolio.up.railway.app/", wide: true }
       ],
       notes: ""
     },
