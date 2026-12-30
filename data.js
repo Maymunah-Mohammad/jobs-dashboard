@@ -1,6 +1,47 @@
 window.JOBS_DASHBOARD_DATA = {
   jobs: [
     {
+      id: "iosc-edtech-senior-ux",
+      title: "Senior UX Designer (منصة تعليم رقمية)",
+      company: "Innovative Outsourcing Services Company",
+      sector: "منصة تعليم رقمي (طلاب · معلمون · أولياء أمور · إداريون) · الرياض (حضوري)",
+      track: "product",
+      platform: "LinkedIn · تم تحميل السيرة الذاتية 🔥",
+      appliedDate: "2026-12-30",
+      status: "review",
+      expectedSalary: "16,000 – 18,000 ريال",
+      url: "https://www.linkedin.com/jobs/view/4505069357/",
+      actionNote: "🔥 تحديث إيجابي جداً (31 ديسمبر 2026): شاهدوا التقديم وحمّلوا سيرتك الذاتية (Resume downloaded by Job Poster) — استعدّي لاحتمال مكالمة فرز أو مقابلة قريبة!",
+      aboutCompany:
+        "شركة Innovative Outsourcing Services Company توظّف هنا لمشروع منصة تعليم رقمية (Digital Education Platform) في الرياض تخدم 4 فئات رئيسية: الطلاب، المعلمين، أولياء الأمور، والإداريين — باللغتين العربية والإنجليزية، مع ملكية كاملة للتجربة من أبحاث المستخدم حتى التسليم للمطورين.",
+      expectedQuestions: [
+        {
+          q: "كيف تصممين منصة تعليمية واحدة تخدم 4 فئات مختلفة (طالب، معلم، ولي أمر، إداري) بدون تشتيت أو تعقيد؟",
+          a: "تحديد Personas وTask Flows منفصلة لكل فئة حسب أولويتها اليومية (مثلاً: الطالب يحتاج وضوح الواجبات والاختبارات، ولي الأمر يحتاج متابعة سريعة ومطمئنة، المعلم والإداري يحتاجان كفاءة وسرعة)، مع نظام صلاحيات وهيكلة معلومات (IA) واضحة وتجربة عربية/إنجليزية RTL متقنة."
+        },
+        {
+          q: "كيف تضمنين شمولية المنصة التعليمية لجميع الطلاب بمن فيهم ذوو الإعاقة؟",
+          a: "نقطة تميزك الأقوى! اربطي تخصصك الموثق في الوصولية (WCAG) + مشروعك الحي «تحدي الوصولية» + خبرتك في أمانة الرياض في تدقيق الوصولية للخدمات العامة."
+        },
+        {
+          q: "حدثينا عن تجربتك من أبحاث المستخدم حتى التسليم للمطورين (Research to Developer Hand-off).",
+          a: "استعرضي أمانة الرياض (UX Audits، مقابلات عن بُعد، Personas، Journeys، DesignOps) + خلفيتك في علوم الحاسب وHTML/CSS/JS اللي تخلي تسليمك للمطورين دقيق وعملي + تطبيقك التعليمي العربي «سُومي» + خبرتك السابقة كمحاضِرة بجامعة الأميرة نورة!"
+        }
+      ],
+      questionsToAsk: [
+        "ما الجهة أو المنصة التعليمية المستفيدة من هذا الدور، وما أبرز أولوية تصميمية في المرحلة الحالية؟",
+        "هل يوجد نظام تصميم قائم للمنصة (أو امتثال لكود المنصات وWCAG) أم سيتم تطويره؟",
+        "كيف يتم الوصول للطلاب والمعلمين وأولياء الأمور لإجراء اختبارات قابلية الاستخدام؟"
+      ],
+      boostSkills: ["Multi-Role EdTech IA (Student/Teacher/Parent/Admin)", "Bilingual Arabic RTL/English Systems", "WCAG Education Accessibility", "Developer Hand-off & DesignOps"],
+      submittedDetails: [
+        { label: "رابط الوظيفة", value: "https://www.linkedin.com/jobs/view/4505069357/" },
+        { label: "مسار الحالة على LinkedIn", value: "1) Application submitted (30 ديسمبر 2026)\n2) Application viewed (31 ديسمبر 2026)\n3) 🔥 Resume downloaded by Job Poster (31 ديسمبر 2026 · قبل 45 دقيقة)", wide: true },
+        { label: "تفاصيل الدور", value: "Riyadh · On-site · Full-time · 1 opening · منصة تعليم رقمية (عربي/إنجليزي) من البحث حتى التسليم للمطورين", wide: true }
+      ],
+      notes: ""
+    },
+    {
       id: "tawteini-retail-uiux",
       title: "أخصائي تجربة واجهة المستخدم (UI/UX Specialist)",
       company: "شركة قطاع بيع وتجزئة (إعلان @Tawteini على X)",
