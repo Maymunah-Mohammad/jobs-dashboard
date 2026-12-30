@@ -38,6 +38,13 @@ window.JOBS_DASHBOARD_DATA = {
         "هل هناك مبادرات حالية لرفع الامتثال لمعايير الوصولية الرقمية وهيئة الحكومة الرقمية؟"
       ],
       boostSkills: ["Service Blueprinting", "مؤشرات DGA وقياس نضج التجربة", "Voice of Beneficiary (VoB)", "شهادة CCXP"],
+      submittedDetails: [
+        { label: "الملفات المرفقة", value: "Maymunah-Aldeghaither-CV.pdf" },
+        { label: "الراتب الحالي / المتوقع", value: "الحالي: 10,000 ريال · المتوقع: 18,000 ريال" },
+        { label: "الجنسية والإقامة", value: "سعودية: نعم · الإقامة في الرياض: نعم" },
+        { label: "سنوات خبرة تجربة المستفيد", value: "2 (سنتان — مُدخلة قبل تعديل الحساب الدقيق إلى سنة CX + سنة وشهرين أمانة)" },
+        { label: "تأكيد الإرسال", value: "Your application was sent to Confidential Government! (29 ديسمبر 2026)", wide: true }
+      ],
       notes: ""
     },
     {
@@ -73,6 +80,12 @@ window.JOBS_DASHBOARD_DATA = {
         "كم حجم فريق تجربة العميل وكيف يتكامل مع فرق المنتج والتسويق؟"
       ],
       boostSkills: ["Omnichannel CX Strategy", "NPS / CSAT / CES", "Journey Mapping", "إدارة أصحاب المصلحة"],
+      submittedDetails: [
+        { label: "الملفات المرفقة", value: "Maymunah-Aldeghaither-CV.pdf" },
+        { label: "بيانات التواصل", value: "wr.maymunah@gmail.com · 0505880138" },
+        { label: "أسئلة إضافية", value: "لا توجد أسئلة فحص إضافية في النموذج" },
+        { label: "تأكيد الإرسال", value: "Your application was sent to Confidential SemiGovernment! (29 ديسمبر 2026)" }
+      ],
       notes: ""
     },
     {
@@ -108,6 +121,13 @@ window.JOBS_DASHBOARD_DATA = {
         "ما أكثر مؤشر تجربة عميل تركزون عليه حالياً (CSAT، Contact Rate، أم Retention)؟"
       ],
       boostSkills: ["Root Cause Analysis", "Contact Rate Optimization", "SQL & Dashboards", "Quick-Commerce CX"],
+      submittedDetails: [
+        { label: "الملفات المرفقة", value: "Maymunah-Aldeghaither-CV.pdf (+ رُفع البورتفوليو الإنجليزي 2026)" },
+        { label: "الراتب المتوقع", value: "18,000 SAR" },
+        { label: "الموقع والجنسية والجنس", value: "Riyadh, Saudi Arabia · Saudi (Yes) · Female" },
+        { label: "اللغات والعمل السابق بـ Delivery Hero", value: "Arabic (Native), English (Fluent) · موظفة سابقة: No" },
+        { label: "تنظيف حقول النموذج", value: "تمت إزالة سطرين مكررين غير مؤرخين قرأهما النظام خطأً من النموذج بدون المساس بملف الـ CV · الموافقة على الخصوصية: I consent", wide: true }
+      ],
       notes: ""
     },
     {
@@ -139,6 +159,13 @@ window.JOBS_DASHBOARD_DATA = {
         "كيف تُقاس تجربة المندوب أسبوعياً أو شهرياً في الفريق؟"
       ],
       boostSkills: ["Field Research & Contextual Inquiry", "Onboarding Optimization", "Retention & Churn Analysis"],
+      submittedDetails: [
+        { label: "الملفات المرفقة", value: "Maymunah-Aldeghaither-CV.pdf (+ رُفع البورتفوليو الإنجليزي 2026)" },
+        { label: "الراتب المتوقع", value: "15,000 SAR" },
+        { label: "الموقع والجنسية والجنس", value: "Riyadh, Saudi Arabia · Saudi (Yes) · Female" },
+        { label: "اللغات والعمل السابق بـ Delivery Hero", value: "Arabic (Native), English (Fluent) · موظفة سابقة: No" },
+        { label: "تأكيد الإرسال", value: "Application submitted · 29 ديسمبر 2026", wide: true }
+      ],
       notes: ""
     },
     {
@@ -174,6 +201,13 @@ window.JOBS_DASHBOARD_DATA = {
         "كيف يتم إشراك الباحث في مرحلة تحديد أولويات خارطة الطريق (Roadmap)؟"
       ],
       boostSkills: ["Mixed-Methods Research", "ResearchOps & Dovetail/Notion", "Usability Benchmarking", "B2B/SaaS Discovery"],
+      submittedDetails: [
+        { label: "الاسم والتواصل", value: "Maymunah Mohammed Aldeghaither · wr.maymunah@gmail.com · +966 50 588 0138" },
+        { label: "الملف المرفق", value: "Maymunah-Aldeghaither-CV.pdf" },
+        { label: "رابط الأعمال", value: "https://maymunah-aldeghaither-portfolio.up.railway.app/" },
+        { label: "الرسالة المُرسلة في خانة Message", value: "ملخص عن الإقامة في الرياض، 5 سنوات UX Research & Audits / 6 سنوات UX & Product Design، بكالوريوس علوم حاسب (PNU)، المباشرة فوراً + رابط لينكدإن والبورتفوليو.", wide: true },
+        { label: "تأكيد الإرسال", value: "HTTP 200 · status: mail_sent (Thank you for your message. It has been sent.)", wide: true }
+      ],
       notes: ""
     },
     {
@@ -209,6 +243,11 @@ window.JOBS_DASHBOARD_DATA = {
         "ما الأدوات الأساسية المستخدمة في تسليم التصاميم للمطورين (Figma، ProtoPie، أم أدوات 3D)؟"
       ],
       boostSkills: ["HMI & Automotive Glanceability", "Figma Tokens & Multi-mode Systems", "Design Leadership & Critique", "ProtoPie Prototyping"],
+      submittedDetails: [
+        { label: "البيانات الشخصية", value: "Ms. Maymunah Aldeghaither · wr.maymunah@gmail.com · +966 50 588 0138 · Riyadh, Saudi Arabia" },
+        { label: "الملفات المرفقة", value: "Maymunah-Aldeghaither-CV.pdf + Maymunah-Aldeghaither-Portfolio-2026-EN.pdf" },
+        { label: "تأكيد الإرسال", value: "Your application has been successfully submitted! (29 ديسمبر 2026)", wide: true }
+      ],
       notes: ""
     },
     {
@@ -240,6 +279,11 @@ window.JOBS_DASHBOARD_DATA = {
         "كيف يتم ربط Figma Tokens مع كود الـ HMI في الفريق الهندسي؟"
       ],
       boostSkills: ["Figma Variables & Design Tokens", "Design System Governance", "RTL & Dark/Light Contrast (WCAG)", "Design-to-Code Handoff"],
+      submittedDetails: [
+        { label: "البيانات الشخصية", value: "Ms. Maymunah Aldeghaither · wr.maymunah@gmail.com · +966 50 588 0138 · Riyadh, Saudi Arabia" },
+        { label: "الملفات المرفقة", value: "Maymunah-Aldeghaither-CV.pdf + Maymunah-Aldeghaither-Portfolio-2026-EN.pdf" },
+        { label: "تأكيد الإرسال", value: "Your application has been successfully submitted! (29 ديسمبر 2026)", wide: true }
+      ],
       notes: ""
     },
     {
@@ -271,6 +315,12 @@ window.JOBS_DASHBOARD_DATA = {
         "كيف تختبرون واجهات ميزات الذكاء الاصطناعي الجديدة مع عملاء الشركات (Enterprise)؟"
       ],
       boostSkills: ["B2B SaaS & Data Visualization UX", "AI Interface Patterns", "CXM Platforms", "Figma Component Libraries"],
+      submittedDetails: [
+        { label: "الملف والرابط المعبّأ", value: "Maymunah-Aldeghaither-CV.pdf · رابط البورتفوليو التفاعلي" },
+        { label: "الراتب الحالي / المتوقع", value: "الحالي: 10,000 · المتوقع: 16,000 ريال" },
+        { label: "إجابات الفحص", value: "Saudi National: YES · خبرة 3+ سنوات: YES" },
+        { label: "حالة النموذج", value: "معبّأ بالكامل بانتظار ضغط Cloudflare Turnstile وإرسال" }
+      ],
       notes: ""
     },
     {
@@ -302,6 +352,10 @@ window.JOBS_DASHBOARD_DATA = {
         "ما حجم فريق التصميم الحالي وهل يوجد Design System معتمد؟"
       ],
       boostSkills: ["Fintech & Digital Banking Flows (KYC/Transfers)", "Figma Component Libraries", "Security & Trust UX"],
+      submittedDetails: [
+        { label: "الملف والبيانات المعبّأة", value: "Maymunah-Aldeghaither-CV.pdf + رسالة تقديم + Arabic RTL: YES + تصريح العمل بالمملكة: YES" },
+        { label: "ما تُرك لاختيارك", value: "سؤالان (وجود رحلتين بنكية/فينتك بالبورتفوليو؟ + بناء مكتبة مكونات Figma؟) + التحقق البشري", wide: true }
+      ],
       notes: ""
     },
     {
@@ -333,6 +387,12 @@ window.JOBS_DASHBOARD_DATA = {
         "ما هي المنتجات الأساسية التي يركز عليها الفريق في منطقة EMEA؟"
       ],
       boostSkills: ["Enterprise & Developer UX Research", "Quantitative Research & Surveys", "Technical Writing in English"],
+      submittedDetails: [
+        { label: "الملفات المرفوعة", value: "Maymunah-Aldeghaither-CV.pdf + Maymunah-Aldeghaither-Portfolio-2026-EN.pdf" },
+        { label: "التعليم والمعدل", value: "Bachelors · Computer Science · GPA 4.45 / 5.00, Graduated with Honors" },
+        { label: "المنطقة الزمنية والبلد", value: "EMEA Time Zones · Saudi Arabia · Saudi Arabian" },
+        { label: "ما تُرك لإكمالك الشخصي", value: "التعهد بالكتابة بدون AI + الأسئلة المقالية الـ 3 + درجات الثانوي + الاستعداد للسفر + reCAPTCHA", wide: true }
+      ],
       notes: ""
     },
     {
@@ -364,6 +424,14 @@ window.JOBS_DASHBOARD_DATA = {
         "هل هناك مسار نمو داخل الشركة من تجربة العميل إلى أبحاث المستخدم أو إدارة المنتج؟"
       ],
       boostSkills: ["B2B Fintech Onboarding", "CRM & Ticketing Tools (Zendesk/Intercom)", "Corporate Spend & Payments Basics"],
+      submittedDetails: [
+        { label: "الملف المرفق", value: "Maymunah-Aldeghaither-CV.pdf" },
+        { label: "سنوات الخبرة في نفس الدور", value: "1-2 years (متطابق تماماً مع سنة CX Manager)" },
+        { label: "سبب ترك العمل الأخير", value: "Project completion (انتهاء المشروع)" },
+        { label: "الراتب الحالي / المتوقع (صافي)", value: "الحالي: 7K - 10K SAR · المتوقع: 10K - 15K SAR (أعلى خيار بالقائمة)" },
+        { label: "المباشرة والحالة الاجتماعية واللغة", value: "Notice: immediate · Marital status: Single · English: Advanced · Education: Bachelor's Degree in Computer Science", wide: true },
+        { label: "تأكيد الإرسال", value: "Your application was sent to SiFi! (30 ديسمبر 2026)", wide: true }
+      ],
       notes: ""
     },
     {
@@ -486,6 +554,13 @@ window.JOBS_DASHBOARD_DATA = {
         "كيف تقيسون أثر التصميم على تحسن درجات الطلاب في القدرات والتحصيلي؟"
       ],
       boostSkills: ["AI-Native Prototyping in Code", "Mobile-First EdTech & Gamification", "A/B Experimentation & Learning Metrics", "Field Research in Saudi Schools"],
+      submittedDetails: [
+        { label: "حالة البوابة الرسمية", value: "careers.learnatnoon.com أكّد: You already applied for this job (ملفك مسجل مسبقاً لديهم)" },
+        { label: "رسالة Nawar Alhaddad (Head of Experience)", value: "رسالة مباشرة (Free Message) بالإنجليزي: تحديث بالبورتفوليو الجديد + ربط علوم الحاسب وتدريس جامعة نورة + منتجين حيّين (Accessibility Challenge و Sumi) + أبحاث أمانة الرياض.", wide: true },
+        { label: "ملاحظة Shivam Pandey (Tech/Design Recruiter)", value: "Connect + Note: Hi Shivam, I applied for Principal Product Designer at Noon & rebuilt my portfolio. Riyadh-based Saudi Product Designer (CS Honors) building AI-native EdTech & learning games in code. Updated portfolio link.", wide: true },
+        { label: "ملاحظة Noor Andejani (Experience Design Manager)", value: "Connect + Note بالعربي: تعريف بميمونة الدغيثر + التقديم على Principal Product Designer + مشاركة البورتفوليو الجديد (لعبة تعليمية وتطبيق تعليمي عربي).", wide: true },
+        { label: "ملاحظة Abdulaziz Alsaeed (Co-Founder & COO)", value: "Connect + Note بالعربي (بصياغة صادقة مباشرة): تعريف بميمونة الدغيثر (علوم حاسب ومصممة منتجات بالرياض) + بناء تطبيقات وألعاب تعليمية بالذكاء الاصطناعي والكود + رابط البورتفوليو الجديد.", wide: true }
+      ],
       notes: ""
     },
     {
@@ -543,6 +618,11 @@ window.JOBS_DASHBOARD_DATA = {
         "كيف يتعاون فريق CX مع فريق المنتج والتصميم داخل مدار وعلم؟"
       ],
       boostSkills: ["B2B Logistics CX", "Journey Mapping", "CSAT / NPS & CRM Analytics", "شهادة CCXP"],
+      submittedDetails: [
+        { label: "السيرة المستخدمة", value: "سيرة Indeed المنظمة المحدثة (Indeed Resume)" },
+        { label: "إجابات الفحص", value: "Riyadh, Saudi Arabia · بكالوريوس إدارة أعمال/تسويق: False (علوم حاسب) · خبرة 5+ سنوات UX/CX: True · خرائط الرحلات وأدوات الدعم واللغتين العربية والإنجليزية: True", wide: true },
+        { label: "تأكيد الإرسال", value: "Your application has been submitted | Applied today on Indeed (29 ديسمبر 2026)", wide: true }
+      ],
       notes: ""
     },
     {
@@ -569,6 +649,12 @@ window.JOBS_DASHBOARD_DATA = {
         "ما طبيعة المنتج والعميل الذي سيُنفّذ له البحث خلال الـ 3 شهور، وما فرص تمديد العقد؟"
       ],
       boostSkills: ["Rapid UX Research", "Usability Testing", "Stakeholder Readouts"],
+      submittedDetails: [
+        { label: "السيرة المستخدمة", value: "Indeed Resume المحدثة" },
+        { label: "الراتب الحالي / المتوقع", value: "الحالي: 10,000 ريال · المتوقع: 15,000 ريال" },
+        { label: "المباشرة والخبرة واللغات", value: "Immediately · خبرة UX Research: 5 سنوات · English Fluent · Arabic True · Maze: False" },
+        { label: "تأكيد الإرسال", value: "Confirmed Applied today on myjobs.indeed.com/applied (29 ديسمبر 2026)", wide: true }
+      ],
       notes: ""
     },
     {
@@ -595,6 +681,12 @@ window.JOBS_DASHBOARD_DATA = {
         "ما نسبة العمل بين تصميم المنتجات الرقمية (UI/UX) مقابل التصاميم الجرافيكية؟"
       ],
       boostSkills: ["Visual Polish & Brand Systems", "Figma Prototyping", "Bilingual RTL/LTR UI"],
+      submittedDetails: [
+        { label: "السيرة المستخدمة", value: "Indeed Resume المحدثة + رابط البورتفوليو التفاعلي" },
+        { label: "الراتب الحالي / المتوقع", value: "الحالي: 10,000 · المتوقع: 16,000 ريال" },
+        { label: "المباشرة والخبرة والجنسية", value: "Notice: 0 (فوراً) · Experience: 6 years · Saudi · Riyadh" },
+        { label: "تأكيد الإرسال", value: "Confirmed Applied today on myjobs.indeed.com/applied (29 ديسمبر 2026)", wide: true }
+      ],
       notes: ""
     },
     {
@@ -621,6 +713,12 @@ window.JOBS_DASHBOARD_DATA = {
         "في أي قطاع يعمل المشروع أو الجهة المستفيدة من هذا الدور؟"
       ],
       boostSkills: ["Client Discovery & Audits", "Figma Design Systems", "WCAG Compliance"],
+      submittedDetails: [
+        { label: "السيرة المستخدمة", value: "Indeed Resume المحدثة" },
+        { label: "الراتب الحالي / المتوقع", value: "الحالي: 10,000 · المتوقع: 16,000 ريال · المباشرة: Immediately (0 days)" },
+        { label: "الخبرة والأدوات", value: "UX/UI Experience: Yes — 6 years · الأدوات: Figma, FigJam, AI Prototyping, HTML5/CSS3" },
+        { label: "تأكيد الإرسال", value: "Confirmed Applied today on myjobs.indeed.com/applied (29 ديسمبر 2026)", wide: true }
+      ],
       notes: ""
     },
     {
@@ -647,6 +745,11 @@ window.JOBS_DASHBOARD_DATA = {
         "كم عدد المصممين في الفريق وما أبرز مخرجات المشروع الحالية؟"
       ],
       boostSkills: ["DesignOps & Governance", "Team Mentoring", "Stakeholder Management"],
+      submittedDetails: [
+        { label: "السيرة والراتب المعبّأ", value: "Indeed Resume · الحالي: 10,000 · المتوقع: 18,000 ريال · المباشرة: Immediately (0 days)" },
+        { label: "إجابات الخبرة الصادقة", value: "خبرة 7+ سنوات UX/UI: False (لديك 6 سنوات) · خبرة 3+ سنوات قيادة UX: False (0–1 سنة) · عربي وإنجليزي · الرياض", wide: true },
+        { label: "الحالة", value: "معبّأ ومفتوح على صفحة Review بانتظار ضغط reCAPTCHA وإرسال", wide: true }
+      ],
       notes: ""
     },
     {
@@ -673,6 +776,11 @@ window.JOBS_DASHBOARD_DATA = {
         "ما القطاع الذي يتبع له المشروع المستهدف لهذا الدور؟"
       ],
       boostSkills: ["Journey Mapping", "Voice of Customer (VoC)", "CSAT / NPS"],
+      submittedDetails: [
+        { label: "السيرة والراتب", value: "Indeed Resume · الحالي: 10,000 · المتوقع: 15,000 ريال · المباشرة: Immediately (0 days)" },
+        { label: "إجابات الفحص الصادقة", value: "خبرة 4+ سنوات CX متفرغة: False (التزاماً بسنة Smart NASA + سنة وشهرين UX/DesignOps بالأمانة) · Arabic Fluent: True · Riyadh", wide: true },
+        { label: "تأكيد الإرسال", value: "Confirmed Applied today on myjobs.indeed.com/applied (29 ديسمبر 2026)", wide: true }
+      ],
       notes: ""
     },
     {
@@ -699,6 +807,11 @@ window.JOBS_DASHBOARD_DATA = {
         "ما المخرجات الرئيسية المطلوبة خلال مدة المشروع (6 شهور)؟"
       ],
       boostSkills: ["Service & Experience Design", "End-to-End Prototyping", "Accessibility (WCAG)"],
+      submittedDetails: [
+        { label: "السيرة والراتب المعبّأ", value: "Indeed Resume · الحالي: 10,000 · المتوقع: 16,000 ريال · المباشرة: Immediately (0 days)" },
+        { label: "إجابات الفحص الصادقة", value: "شهادة CCXP: False · خبرة 10+ سنوات: False · Arabic Fluent: True · خرائط الرحلات والأبحاث وPersonas وتدقيق UX: True", wide: true },
+        { label: "الحالة", value: "معبّأ ومفتوح على صفحة Review بانتظار ضغط reCAPTCHA وإرسال", wide: true }
+      ],
       notes: ""
     },
     {
@@ -730,6 +843,12 @@ window.JOBS_DASHBOARD_DATA = {
         "ما حجم فريق التصميم والمنتج وهل يوجد Design System قائم؟"
       ],
       boostSkills: ["Figma Design Systems", "Product Analytics (Mixpanel / UXCam)", "Remote Async Design Collaboration"],
+      submittedDetails: [
+        { label: "الملف المرفوع", value: "Maymunah-Aldeghaither-CV.pdf" },
+        { label: "الراتب المتوقع والمباشرة", value: "16,000 SAR · How soon can you join: immediately" },
+        { label: "الجنسية والخبرة", value: "Saudi National: Yes · Nationality: Saudi Arabia · Located in KSA: Yes · Arabic Speaker: Yes · UI/UX Years: 6" },
+        { label: "تأكيد ZenATS", value: "You have submitted your CV to this job on Dec 4, 2026", wide: true }
+      ],
       notes: ""
     },
     {

@@ -197,8 +197,11 @@
               <span class="job-sector">${escapeHtml(job.platform)}</span>
               <div class="job-footer-btns">
                 ${linkBtn}
+                <button type="button" class="btn btn-ghost btn-sm" data-open-record="${escapeHtml(job.id)}">
+                  البيانات المُرسلة
+                </button>
                 <button type="button" class="btn btn-soft btn-sm" data-open-prep="${escapeHtml(job.id)}">
-                  تحضير المقابلة والأسئلة ←
+                  تحضير المقابلة ←
                 </button>
               </div>
             </div>
@@ -310,13 +313,35 @@
     document.body.classList.remove("modal-open");
   }
 
-  function openJobPrepModal(jobId) {
+  function openJobPrepModal(jobId, focusRecord = false) {
     const job = state.find((j) => j.id === jobId);
     if (!job) return;
     currentPrepJobId = jobId;
 
     document.getElementById("prepModalOrg").textContent = `${job.company} · ${formatElapsed(daysSince(job.appliedDate))}`;
     document.getElementById("prepModalTitle").textContent = job.title;
+
+    const submittedRows = (job.submittedDetails || [])
+      .map(
+        (row) => `
+        <li class="submitted-kv-item ${row.wide ? "kv-wide" : ""}">
+          <span class="submitted-kv-label">${escapeHtml(row.label)}</span>
+          <span class="submitted-kv-val">${escapeHtml(row.value)}</span>
+        </li>
+      `
+      )
+      .join("");
+
+    const submittedBlockHtml = `
+      <div class="prep-block prep-block-record" id="submittedRecordBlock">
+        <h3>سجل البيانات والإجابات المُرسلة في التقديم (للمراجعة)</h3>
+        ${
+          submittedRows
+            ? `<ul class="submitted-kv-list">${submittedRows}</ul>`
+            : `<p>تقديم سابق عبر ${escapeHtml(job.platform)} — لا توجد تفاصيل حقول مسجلة من هذه الجلسة.</p>`
+        }
+      </div>
+    `;
 
     const qs = (job.expectedQuestions || [])
       .map(
@@ -337,7 +362,7 @@
       .map((s) => `<span class="skill-tag">${escapeHtml(s)}</span>`)
       .join("");
 
-    document.getElementById("prepModalBody").innerHTML = `
+    const prepBlocksHtml = `
       <div class="prep-block prep-block-highlight">
         <h3>وش تعرفين عن ${escapeHtml(job.company)}؟</h3>
         <p>${escapeHtml(job.aboutCompany || "ابحثي عن أحدث منتجات الجهة وربطها بخبرتك في تجربة المستخدم وتجربة العميل والوصولية.")}</p>
@@ -367,6 +392,10 @@
             </div>`
           : ""
       }
+    `;
+
+    document.getElementById("prepModalBody").innerHTML = `
+      ${focusRecord ? submittedBlockHtml + prepBlocksHtml : prepBlocksHtml + submittedBlockHtml}
 
       <div class="prep-block">
         <h3>ملاحظاتك الشخصية (تُحفظ تلقائياً في المتصفح)</h3>
@@ -462,8 +491,13 @@
     });
 
     document.getElementById("jobsGrid").addEventListener("click", (e) => {
+      const recBtn = e.target.closest("[data-open-record]");
+      if (recBtn) {
+        openJobPrepModal(recBtn.dataset.openRecord, true);
+        return;
+      }
       const btn = e.target.closest("[data-open-prep]");
-      if (btn) openJobPrepModal(btn.dataset.openPrep);
+      if (btn) openJobPrepModal(btn.dataset.openPrep, false);
     });
 
     document.getElementById("bankPrepGrid").addEventListener("click", (e) => {
