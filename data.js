@@ -2,39 +2,43 @@ window.JOBS_DASHBOARD_DATA = {
   jobs: [
     {
       id: "cognitud-gov-senior-ux",
-      title: "Senior User Experience (UI/UX) Designer (منصات حكومية ومؤسسية)",
-      company: "Cognitud (توظيف لصالح جهة بالرياض)",
-      sector: "منصات رقمية حكومية ومؤسسية · الرياض (حضوري)",
+      title: "Senior User Experience (UI/UX) Designer — TCS (Permanent)",
+      company: "TCS (Tata Consultancy Services) · عبر Cognitud",
+      sector: "استشارات وتقنية عالمية (منصات حكومية ومؤسسية) · الرياض (حضوري · دائم)",
       track: "product",
-      platform: "LinkedIn Easy Apply",
+      platform: "LinkedIn · تواصل المستقطب 🔥",
       appliedDate: "2027-01-01",
-      status: "submitted",
-      expectedSalary: "18,000 ريال",
+      status: "review",
+      expectedSalary: "16,000 ريال (قابل للتفاوض)",
       url: "https://www.linkedin.com/jobs/view/4506785565/",
-      actionNote: "تم إرسال التقديم عبر LinkedIn Easy Apply (بعد ساعة واحدة فقط من النشر، 18 متقدم فقط!). تذكري في أول مكالمة التأكد من اسم الجهة/العميل المستفيد في الرياض — وبريد المستقطب لإرسال البورتفوليو الإضافي: pawan@cognitud.in.",
+      actionNote: "🔥 تحديث سريع (1 يناير 2027): تواصل معك المستقطب Pawan خلال 5 ساعات من التقديم لدور دائم في TCS (Tata Consultancy Services) بالرياض، وأرسلتِ له كل التفاصيل المطلوبة بالإيميل + تأكيد على LinkedIn!",
       aboutCompany:
-        "شركة استشارات وتوظيف (Cognitud / Candorwise) تستقطب مصممة UI/UX أولى محلية بالرياض ناطقة بالعربية لدعم تصميم منصات رقمية حكومية ومؤسسية (Enterprise & Government Digital Platforms) بالتعاون مع محللي الأعمال ومهندسي الحلول.",
+        "TCS (Tata Consultancy Services) من أكبر شركات الخدمات والاستشارات التقنية في العالم ولها حضور قوي جداً في الرياض (وتضم مشاريع تحول رقمي كبرى للجهات الحكومية والمؤسسية وأرامكو ومركزاً تقنياً نسائياً رائداً في الرياض). الدور وظيفة دائمة مع TCS نفسها للعمل على منصات رقمية حكومية ومؤسسية بالرياض.",
       expectedQuestions: [
         {
-          q: "حدثينا عن خبرتك في تصميم منصات حكومية أو مؤسسية باللغتين العربية (RTL) والإنجليزية مع معايير الوصولية؟",
+          q: "وش تعرفين عن TCS (Tata Consultancy Services) وحضورها في السعودية؟",
+          a: "TCS من عمالقة التقنية والاستشارات عالمياً وتشارك بقوة في مشاريع التحول الرقمي الحكومي والمؤسسي في المملكة، ولها مبادرة بارزة في تمكين الكفاءات النسائية التقنية بالرياض."
+        },
+        {
+          q: "حدثينا عن خبرتك في تصميم منصات حكومية ومؤسسية باللغتين العربية (RTL) والإنجليزية مع الوصولية (WCAG)؟",
           a: "خبرتك في أمانة منطقة الرياض تطابق كل كلمة بالوصف! استعرضي نظام الرخص الموحد ومنصة التظلمات وبوابة الخدمات الإلكترونية، وتحويل متطلبات محللي الأعمال إلى شاشات وتدفقات واضحة متوافقة مع WCAG."
         },
         {
-          q: "كيف تتعاونين مع محللي الأعمال (Business Analysts) ومهندسي الحلول (Solution Architects) أثناء جلسات الاعتماد؟",
-          a: "اشرحي منهجيتك العملية: مراجعة متطلبات محلل الأعمال ← بناء User Journeys وPersonas وWireframes وتفاعلات قابلة للتعديل في Figma ← جلسات تحقق مع أصحاب المصلحة ← توثيق منظم (DesignOps) وتسليم واضح بفضل خلفيتك في علوم الحاسب."
+          q: "كيف تتعاونين مع محللي الأعمال (Business Analysts) ومهندسي الحلول (Solution Architects) في بيئة استشارات؟",
+          a: "مراجعة متطلبات محلل الأعمال ← بناء User Journeys وPersonas وWireframes وتفاعلات قابلة للتعديل في Figma ← جلسات تحقق مع العميل وأصحاب المصلحة ← توثيق DesignOps وتسليم واضح مدعوم بخلفيتك في علوم الحاسب."
         }
       ],
       questionsToAsk: [
-        "ما اسم الجهة الحكومية أو المؤسسية المستفيدة من هذا المشروع في الرياض؟",
-        "هل الدور تعاقدي أم مباشر مع العميل، وما نظام التصميم المعتمد (مثل كود المنصات DGA)؟"
+        "ما الجهة الحكومية أو المؤسسية التي يخدمها المشروع الحالي في الرياض؟ (مهم للتحقق من توافقه مع شرطك!)",
+        "ما هي مراحل المقابلات القادمة مع فريق TCS؟",
+        "هل المشروع يلتزم بنظام التصميم الوطني السعودي (كود المنصات DGA) ومعايير الوصولية WCAG؟"
       ],
-      boostSkills: ["Government Digital Platforms & DGA Platforms Code", "Arabic RTL & WCAG Compliance", "Stakeholder Validation with BAs & Architects"],
+      boostSkills: ["TCS Enterprise Delivery & Stakeholder Validation", "Government Digital Platforms & DGA Platforms Code", "Arabic RTL & WCAG Compliance", "Figma Design Systems"],
       submittedDetails: [
-        { label: "الملف المرفق", value: "Maymunah-Aldeghaither-CV.pdf (رُفع حديثاً · لم يظهر حقل منفصل للبورتفوليو في Easy Apply)" },
-        { label: "بيانات التواصل والموقع", value: "wr.maymunah@gmail.com · +966 0505880138 · Riyadh, Saudi Arabia" },
-        { label: "سنوات الخبرة المُدخلة", value: "User Interface Design: 6 · User Experience (UX): 6 · Figma: 5" },
-        { label: "التصريح واللغة", value: "Authorized to work in Saudi Arabia: Yes · Arabic proficiency: Native or bilingual" },
-        { label: "تأكيد الإرسال", value: "Your application was sent to Cognitud! (1 يناير 2027 · 18 متقدم فقط وقت التقديم)", wide: true }
+        { label: "تقديم LinkedIn Easy Apply", value: "Maymunah-Aldeghaither-CV.pdf · UI: 6 · UX: 6 · Figma: 5 · Saudi Auth: Yes · Arabic: Native (1 يناير 2027)" },
+        { label: "🔥 رد المستقطب (Pawan S Dhadavai)", value: "تواصل على خاص LinkedIn بنفس اليوم: الفرصة وظيفة دائمة (Permanent) لدى TCS (Tata Consultancy Services) وطلب 10 بيانات أساسية.", wide: true },
+        { label: "البيانات التي أرسلتِها بالإيميل (pawan@cognitud.in)", value: "Nationality: Saudi · Total Exp: 7 years · Relevant Exp: 6 years · CTC: 10,000 SAR/month · eCTC: 16,000 SAR/month (negotiable based on role scope & benefits) · Notice: Immediate · Location: Riyadh · Current company: Freelance · Visa: N/A (Saudi National) · Arabic: Native", wide: true },
+        { label: "تأكيد LinkedIn", value: "أُرسلت رسالة تأكيد على خاص LinkedIn بإرسال جميع التفاصيل إلى pawan@cognitud.in.", wide: true }
       ],
       notes: ""
     },
