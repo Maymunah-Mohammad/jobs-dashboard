@@ -1,6 +1,44 @@
 window.JOBS_DASHBOARD_DATA = {
   jobs: [
     {
+      id: "cognitud-gov-senior-ux",
+      title: "Senior User Experience (UI/UX) Designer (منصات حكومية ومؤسسية)",
+      company: "Cognitud (توظيف لصالح جهة بالرياض)",
+      sector: "منصات رقمية حكومية ومؤسسية · الرياض (حضوري)",
+      track: "product",
+      platform: "LinkedIn Easy Apply",
+      appliedDate: "2027-01-01",
+      status: "submitted",
+      expectedSalary: "18,000 ريال",
+      url: "https://www.linkedin.com/jobs/view/4506785565/",
+      actionNote: "تم إرسال التقديم عبر LinkedIn Easy Apply (بعد ساعة واحدة فقط من النشر، 18 متقدم فقط!). تذكري في أول مكالمة التأكد من اسم الجهة/العميل المستفيد في الرياض — وبريد المستقطب لإرسال البورتفوليو الإضافي: pawan@cognitud.in.",
+      aboutCompany:
+        "شركة استشارات وتوظيف (Cognitud / Candorwise) تستقطب مصممة UI/UX أولى محلية بالرياض ناطقة بالعربية لدعم تصميم منصات رقمية حكومية ومؤسسية (Enterprise & Government Digital Platforms) بالتعاون مع محللي الأعمال ومهندسي الحلول.",
+      expectedQuestions: [
+        {
+          q: "حدثينا عن خبرتك في تصميم منصات حكومية أو مؤسسية باللغتين العربية (RTL) والإنجليزية مع معايير الوصولية؟",
+          a: "خبرتك في أمانة منطقة الرياض تطابق كل كلمة بالوصف! استعرضي نظام الرخص الموحد ومنصة التظلمات وبوابة الخدمات الإلكترونية، وتحويل متطلبات محللي الأعمال إلى شاشات وتدفقات واضحة متوافقة مع WCAG."
+        },
+        {
+          q: "كيف تتعاونين مع محللي الأعمال (Business Analysts) ومهندسي الحلول (Solution Architects) أثناء جلسات الاعتماد؟",
+          a: "اشرحي منهجيتك العملية: مراجعة متطلبات محلل الأعمال ← بناء User Journeys وPersonas وWireframes وتفاعلات قابلة للتعديل في Figma ← جلسات تحقق مع أصحاب المصلحة ← توثيق منظم (DesignOps) وتسليم واضح بفضل خلفيتك في علوم الحاسب."
+        }
+      ],
+      questionsToAsk: [
+        "ما اسم الجهة الحكومية أو المؤسسية المستفيدة من هذا المشروع في الرياض؟",
+        "هل الدور تعاقدي أم مباشر مع العميل، وما نظام التصميم المعتمد (مثل كود المنصات DGA)؟"
+      ],
+      boostSkills: ["Government Digital Platforms & DGA Platforms Code", "Arabic RTL & WCAG Compliance", "Stakeholder Validation with BAs & Architects"],
+      submittedDetails: [
+        { label: "الملف المرفق", value: "Maymunah-Aldeghaither-CV.pdf (رُفع حديثاً · لم يظهر حقل منفصل للبورتفوليو في Easy Apply)" },
+        { label: "بيانات التواصل والموقع", value: "wr.maymunah@gmail.com · +966 0505880138 · Riyadh, Saudi Arabia" },
+        { label: "سنوات الخبرة المُدخلة", value: "User Interface Design: 6 · User Experience (UX): 6 · Figma: 5" },
+        { label: "التصريح واللغة", value: "Authorized to work in Saudi Arabia: Yes · Arabic proficiency: Native or bilingual" },
+        { label: "تأكيد الإرسال", value: "Your application was sent to Cognitud! (1 يناير 2027 · 18 متقدم فقط وقت التقديم)", wide: true }
+      ],
+      notes: ""
+    },
+    {
       id: "iosc-edtech-senior-ux",
       title: "Senior UX Designer (منصة تعليم رقمية)",
       company: "Innovative Outsourcing Services Company",
